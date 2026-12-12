@@ -1,40 +1,34 @@
 # Onzaris
 
-**Supervised, exception-driven soccer operations.**
+**Sports operations platform on web, iOS, Android and in ChatGPT.**
 
-Onzaris is a bilingual operations concept for leagues, tournaments, clubs and independent soccer competitions. It connects scheduling, fields, officials, game sheets, results and communications so routine work can move through one workflow while sensitive decisions remain with the responsible person.
+Scheduling, referee assignment, game sheets, results and payments in one place, in French and English.
 
-## Why it exists
+[Open in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ac007168d708191a44ef84cfd550d66) · [88-second demo](https://youtu.be/bJ2LqVTr1_I) · [Démo en français](https://youtu.be/euHuYCvj9x4) · [App Store](https://apps.apple.com/ca/app/onzaris/id6793608599) · [Google Play](https://play.google.com/store/apps/details?id=ca.onzaris.mobile) · [onzaris.com](https://www.onzaris.com)
 
-Small and mid-sized sports organizations often move the same information between spreadsheets, email, messaging apps and an official federation system. The first Onzaris use case is deliberately narrow: run one real competition in parallel, measure the removed administrative work, and preserve a complete export and rollback path.
+## The MCP server
 
-## Product direction
+Approved by OpenAI and live in ChatGPT. It lets ChatGPT act on real league data, safely:
 
-- conflict-aware scheduling and rescheduling;
-- official availability, eligibility and assignment workflow;
-- role-specific game-day and result workflows;
-- targeted communications connected to operational changes;
-- bilingual, responsive experiences for administrators, officials, members and teams;
-- controlled AI recommendations with human approval and an audit trail.
+- **Sign-in**: OAuth 2.1 with PKCE.
+- **Permissions**: role-based scopes, with read and write kept separate.
+- **Human in control**: a write is refused without explicit confirmation.
+- **No double actions**: writes require an idempotency key.
+- **Traceability**: audit logging.
 
-## What this public repository contains
+## Stack
 
-This repository is a **portfolio-facing project brief**, not the production source code. The implementation repository, operational data, credentials, CRM exports, test fixtures and deployment configuration are intentionally kept private.
+| Part | Built with |
+|---|---|
+| Web app | Next.js, TypeScript, PostgreSQL |
+| Mobile app | Expo, React Native (iOS and Android) |
+| Payments | Stripe |
+| ChatGPT app | MCP server (TypeScript SDK) |
 
-The live product site is available at [www.onzaris.com](https://www.onzaris.com).
+## About this repository
 
-## Current validation stage
+This is the public overview of the product. The production source code is private. I can walk you through it on a call.
 
-Onzaris is designed to be validated through a paid, assisted pilot for one bounded competition. The key question is not whether AI can generate a schedule; it is whether an organization can remove manual work without creating another layer of duplicate entry beside its mandated system.
-
-The next evidence target is a small cohort of real organizations willing to share a workflow, provide a non-sensitive export and test a parallel operating loop with measurable success criteria.
-
-## Selected technical themes
-
-`Next.js` · `TypeScript` · `PostgreSQL` · `SQLite` · `responsive web` · `PWA` · `role-scoped operations` · `auditability` · `human-in-the-loop AI`
-
-## Note for reviewers
-
-This public repository intentionally exposes almost no implementation detail. It exists to document the product problem, the validation strategy and the design direction for a portfolio or résumé. A private technical walkthrough can be provided when appropriate.
+Built and sold by [Akrem Ziani](https://www.akremziani.com), Montréal · akrem@akremziani.com
 
 © 2026 Akrem Ziani. All rights reserved.
