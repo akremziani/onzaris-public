@@ -1,0 +1,4 @@
+[
+  {"id":"A","start":"2026-11-01T01:30:00-04:00","end":"2026-11-01T01:30:00-05:00","venue":"rink-1","teams":["red","blue"],"officials":["ref-7"]},
+  {"id":"B","start":"2026-11-01T06:00:00Z","end":"2026-11-01T07:00:00Z","venue":"rink-2","teams":["green","yellow"],"officials":["ref-7"]}
+]
